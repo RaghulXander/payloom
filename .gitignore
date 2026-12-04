@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+.pytest_cache/
+
+# Node / JS / TS
+node_modules/
+packages/*/dist/
+*.tsbuildinfo
+
+# Secrets & OS
+.env
+.env.*
+!.env.example
+.DS_Store
