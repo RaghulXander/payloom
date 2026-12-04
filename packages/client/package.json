@@ -1,9 +1,17 @@
 {
   "name": "@raghulxander/payloom-client",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Design-agnostic TypeScript and headless React client for Payloom Razorpay checkout, invoices, and order management.",
   "type": "module",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RaghulXander/payloom.git",
+    "directory": "packages/client"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
   "main": "./dist/index.cjs",
   "module": "./dist/index.mjs",
   "types": "./dist/index.d.mts",

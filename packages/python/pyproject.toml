@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "payloom"
-version = "0.1.0"
+version = "0.1.1"
 description = "Reusable plug-and-play Razorpay checkout, webhook, invoice, refund, and order management SDK for FastAPI + SQLAlchemy."
 readme = "README.md"
 requires-python = ">=3.11"

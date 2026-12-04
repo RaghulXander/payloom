@@ -22,7 +22,7 @@ payloom/
 ### Install from GitHub
 
 ```sh
-pip install "git+https://github.com/RaghulXander/payloom.git@v0.1.0#subdirectory=packages/python"
+pip install "git+https://github.com/RaghulXander/payloom.git@v0.1.1#subdirectory=packages/python"
 ```
 
 ### Capabilities
@@ -44,11 +44,20 @@ pip install "git+https://github.com/RaghulXander/payloom.git@v0.1.0#subdirectory
 
 Design-agnostic API client + Razorpay Checkout state controller. Bring your own pricing cards, buttons, modals, and admin tables.
 
-### Install
+### Install from GitHub Packages (free for private repos)
+
+1. In the consuming project's `.npmrc` (and your user `~/.npmrc` with a GitHub token that has `read:packages`):
+
+```ini
+@raghulxander:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=${GITHUB_PACKAGES_TOKEN}
+```
+
+2. Install the client package:
 
 ```sh
 bun add @raghulxander/payloom-client
-# or from GitHub after building / via npm publish
+# or: npm install @raghulxander/payloom-client
 ```
 
 ### Framework-Agnostic Usage
