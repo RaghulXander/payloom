@@ -10,7 +10,7 @@ Originally built for Razorpay Test & Live Mode, Payloom separates provider mecha
 payloom/
 ├── packages/
 │   ├── python/                 # `payloom` Python SDK (FastAPI + SQLAlchemy)
-│   └── client/                 # `@raghulxander/payloom-client` headless TS/React client
+│   └── client/                 # `@raghul_xander/payloom-client` headless TS/React client
 ├── LICENSE
 └── README.md
 ```
@@ -22,7 +22,7 @@ payloom/
 ### Install from GitHub
 
 ```sh
-pip install "git+https://github.com/RaghulXander/payloom.git@v0.1.1#subdirectory=packages/python"
+pip install "git+https://github.com/RaghulXander/payloom.git@v0.1.2#subdirectory=packages/python"
 ```
 
 ### Capabilities
@@ -44,26 +44,17 @@ pip install "git+https://github.com/RaghulXander/payloom.git@v0.1.1#subdirectory
 
 Design-agnostic API client + Razorpay Checkout state controller. Bring your own pricing cards, buttons, modals, and admin tables.
 
-### Install from GitHub Packages (free for private repos)
-
-1. In the consuming project's `.npmrc` (and your user `~/.npmrc` with a GitHub token that has `read:packages`):
-
-```ini
-@raghulxander:registry=https://npm.pkg.github.com
-//npm.pkg.github.com/:_authToken=${GITHUB_PACKAGES_TOKEN}
-```
-
-2. Install the client package:
+### Install from npmjs.org
 
 ```sh
-bun add @raghulxander/payloom-client
-# or: npm install @raghulxander/payloom-client
+bun add @raghul_xander/payloom-client
+# or: npm install @raghul_xander/payloom-client
 ```
 
 ### Framework-Agnostic Usage
 
 ```ts
-import { PayloomClient, launchRazorpayCheckout } from '@raghulxander/payloom-client';
+import { PayloomClient, launchRazorpayCheckout } from '@raghul_xander/payloom-client';
 
 const payloom = new PayloomClient({
   baseUrl: process.env.NEXT_PUBLIC_API_URL ?? '',
@@ -89,8 +80,8 @@ await launchRazorpayCheckout({
 ### Headless React Hook Usage
 
 ```tsx
-import { PayloomClient } from '@raghulxander/payloom-client';
-import { usePayloomCheckout } from '@raghulxander/payloom-client/react';
+import { PayloomClient } from '@raghul_xander/payloom-client';
+import { usePayloomCheckout } from '@raghul_xander/payloom-client/react';
 
 const payloom = new PayloomClient({ baseUrl: '', getAccessToken: () => token });
 
